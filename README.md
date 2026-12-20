@@ -32,14 +32,14 @@ Team of 5 · I own the **Sousse site** and the company's **central LDAP director
 
 `GNS3` `Cisco IOS` `Ubuntu Server` `OpenLDAP`
 
-### 🪵 WOODEXIA: carpentry workshop management app *(2025–26)*
+### 🪵 [WOODEXIA: carpentry workshop management app](https://github.com/ayariyasine03-ctrl/woodexia-tasks-module) *(2025–26)*
 Team of 6 · I built the **task management module**.
 - CRUD, multi-criteria search, priorities, interactive Kanban board, PDF export
 - With a teammate: RFID access control with an automatic door on Arduino
 
 `C++` `Qt 6` `Oracle` `Arduino`
 
-### 🎮 GameAct: gaming community web platform *(2025–26)*
+### 🎮 [GameAct: gaming community web platform](https://github.com/ayariyasine03-ctrl/gameact-quiz-module) *(2025–26)*
 Team of 6 · I built the **Quiz module**.
 - Timed quizzes, scoring, PDF certificates, admin area
 - Questions read aloud with the Web Speech API
