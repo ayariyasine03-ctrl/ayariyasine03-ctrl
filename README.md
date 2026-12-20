@@ -46,8 +46,17 @@ Team of 6 · I built the **Quiz module**.
 
 `PHP` `MySQL` `JavaScript` `Bootstrap`
 
-### 🧩 2D platform game: puzzle module *(2024–25)*
-Individual module in a team game.
-- Drag & drop puzzles, timer, score, win/lose animations, unlocks the next level
+### 🧩 Glitchverse: The Legend of 3 Stones, 2D platform game *(2024–25)*
+Team project in C with SDL 1.2 on Linux. My parts:
+- **Puzzle module** (Quiz and Puzzle): drag & drop, timer, score, win/lose animations; solving it unlocks the next level
+- **Options menu** used across the whole game: volume (up, down, mute) and normal or full-screen display
+- **Level 2 design** (underwater stage)
 
-`C` `SDL 1.2`
+<p>
+  <img src="assets/glitchverse/menu.jpg" width="32%" alt="Glitchverse main menu">
+  <img src="assets/glitchverse/enigmes.jpg" width="32%" alt="Puzzle module: Quiz or Puzzle">
+  <img src="assets/glitchverse/options.jpg" width="32%" alt="Options menu">
+</p>
+<img src="assets/glitchverse/stage2.jpg" width="97%" alt="Level 2, underwater stage">
+
+`C` `SDL 1.2` `SDL_image` `SDL_ttf` `SDL_mixer`
